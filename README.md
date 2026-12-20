@@ -3,7 +3,6 @@
   <img src="./Banner.png" width="100%" />
 </div>
 <div align="center">
-
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=25&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=WELCOME+TO+MY+DIGITAL+SPACE;AI+%26+ML+ENTHUSIAST;BUILDING+THE+FUTURE+WITH+CODE" />
 
 # `> INITIALIZING DEVELOPER PROFILE...`
