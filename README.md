@@ -1,6 +1,6 @@
 # CHARUNYA-KAKARLA-
 <div align="center">
-  <img src="./banner.png" width="100%" />
+  <img src="./Banner.png" width="100%" />
 </div>
 <div align="center">
 
@@ -35,14 +35,6 @@
 - [ ] Explore Web Development.
 - [ ] Understand Git and GitHub.
 - [ ] Build my first AI/ML project.
-
-## `> GITHUB_ANALYTICS`
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CHARUNYA KAKARLA&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=CHARUNYA KAKARLA&theme=tokyonight&hide_border=true&background=0D1117" width="48%" />
-</p>
-
 ## `> CONNECT_WITH_ME`
 
 <p align="center">
