@@ -43,7 +43,7 @@
 ## `> CONNECT_WITH_ME`
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/CHARUNYA KAKARLA">
     <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00F7FF"/>
   </a>
 </p>
